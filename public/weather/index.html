@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="/weather/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Weather Dashboard</h1>
+    <p>Search for a city to see current weather and a 7-day forecast (data from Open-Meteo).</p>
+    <div class="search">
+      <input id="city-input" type="text" placeholder="Enter city name (e.g. London)" />
+      <button id="search-btn">Search</button>
+    </div>
+    <div id="message" class="message"></div>
+
+    <section id="current" class="panel hidden">
+      <h2>Current Weather</h2>
+      <div id="current-content"></div>
+    </section>
+
+    <section id="forecast" class="panel hidden">
+      <h2>7-day Forecast</h2>
+      <div id="forecast-content" class="forecast-grid"></div>
+    </section>
+
+    <footer>
+      <small>Powered by Open-Meteo (no API key required). See <a href="https://open-meteo.com/" target="_blank" rel="noopener">open-meteo.com</a></small>
+    </footer>
+  </div>
+  <script src="/weather/app.js"></script>
+</body>
+</html>

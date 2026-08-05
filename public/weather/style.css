@@ -1,0 +1,15 @@
+body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:#f7fafc; color:#111; }
+.container { max-width:900px; margin:28px auto; padding:18px; background: white; border-radius:8px; box-shadow: 0 6px 18px rgba(15,23,42,0.08); }
+.search { display:flex; gap:8px; margin-bottom:8px; }
+.search input { flex:1; padding:10px; border:1px solid #ddd; border-radius:6px; }
+.search button { padding:10px 14px; border:none; background:#2563eb; color:white; border-radius:6px; cursor:pointer; }
+.message { margin:6px 0; color:#555; }
+.panel { margin-top:16px; }
+.hidden { display:none; }
+.current-grid { display:flex; gap:12px; align-items:center; }
+.forecast-grid { display:flex; gap:12px; flex-wrap:wrap; margin-top:12px; }
+.forecast-card { background:#f1f5f9; padding:10px; border-radius:8px; width:130px; box-shadow:0 2px 6px rgba(2,6,23,0.05); }
+.fc-date { font-weight:600; margin-bottom:6px; }
+.fc-main { font-size:18px; margin-bottom:6px; }
+.fc-sub { font-size:13px; color:#334155; }
+footer { margin-top:16px; color:#64748b; }
