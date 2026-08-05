@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Avatar 3D Model Search</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 16px; }
+    input[type=text] { width: 60%; padding: 8px; }
+    button { padding: 8px 12px; }
+    .result { border-bottom: 1px solid #eee; padding: 8px 0; }
+    img.thumb { max-width: 120px; max-height: 90px; margin-right: 12px; }
+    .flex { display:flex; align-items:center }
+  </style>
+</head>
+<body>
+  <h1>Avatar 3D Model Search</h1>
+  <p>Enter a search term to find free 3D models (obj, fbx, glb, gltf, blend, zip, etc.) across multiple sources.</p>
+  <div>
+    <input id="q" type="text" placeholder="Search for: sword, car, character ..." />
+    <button id="search">Search</button>
+  </div>
+  <div style="margin-top:8px">
+    Sources:
+    <label><input type="checkbox" class="src" value="duckduckgo" checked /> DuckDuckGo</label>
+    <label><input type="checkbox" class="src" value="github" checked /> GitHub</label>
+    <label><input type="checkbox" class="src" value="sketchfab" checked /> Sketchfab</label>
+    <label><input type="checkbox" class="src" value="thingiverse" checked /> Thingiverse</label>
+  </div>
+  <h2>Results</h2>
+  <div id="results"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
